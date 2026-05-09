@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: product-management
+  datasource:
+    url: jdbc:h2:mem:productsdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  h2:
+    console:
+      enabled: true
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+jwt:
+  secret: mySuperSecretKeyMySuperSecretKey123456
+  expiration: 3600000
+
+server:
+  port: 8081
